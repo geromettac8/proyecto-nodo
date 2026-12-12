@@ -243,4 +243,287 @@ figure img {
   display: none;
 }
 
+/* ==================================
+   NODO - PÁGINA DE INICIO
+================================== */
+.inicio-nodo .hero-nodo {
+  text-align: center;
+  padding: 60px 30px;
+  margin-bottom: 40px;
+  border: 1px solid rgba(55, 125, 255, 0.25);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.03);
+}
+.inicio-nodo .hero-nodo .titulo-principal {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+.inicio-nodo .hero-nodo .texto-general {
+  max-width: 800px;
+  margin: 20px auto 0;
+}
+.inicio-nodo .grid-inicio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 50px;
+}
+.inicio-nodo .tarjeta-inicio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+  padding: 30px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(55, 125, 255, 0.25);
+  background: rgba(255, 255, 255, 0.04);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.inicio-nodo .tarjeta-inicio:hover {
+  border-color: #377DFF;
+  box-shadow: 0 8px 30px rgba(55, 125, 255, 0.15);
+}
+.inicio-nodo .tarjeta-inicio .titulo-secundario {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+.inicio-nodo .tarjeta-inicio .texto-general {
+  font-size: 1rem;
+}
+.inicio-nodo .tarjeta-inicio ul {
+  text-align: left;
+  padding-left: 20px;
+}
+.inicio-nodo .identidad-nodo {
+  width: 100%;
+  margin: auto 0;
+}
+.inicio-nodo .identidad-nodo img {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+}
+@media (max-width: 900px) {
+  .inicio-nodo .grid-inicio {
+    grid-template-columns: 1fr;
+  }
+  .inicio-nodo .hero-nodo {
+    padding: 35px 20px;
+  }
+}
+
+/* Ajustes estéticos del inicio */
+.inicio-nodo .texto-destacado {
+  color: #377DFF;
+  text-shadow: 0 0 25px rgba(55, 125, 255, 0.25);
+}
+.inicio-nodo .tarjeta-inicio {
+  justify-content: center;
+}
+.inicio-nodo .tarjeta-inicio:hover {
+  border-color: #377DFF;
+  box-shadow: 0 0 25px rgba(55, 125, 255, 0.25);
+}
+.inicio-nodo .tarjeta-inicio h3 {
+  font-size: 1.2rem;
+}
+.inicio-nodo .identidad-nodo {
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  padding: 15px;
+  margin: 0;
+}
+.inicio-nodo .identidad-nodo img {
+  max-width: 240px;
+  background: transparent;
+  box-shadow: none;
+}
+.inicio-nodo .seccion-proyectos #carouselNodo {
+  max-width: 750px;
+  width: 100%;
+  margin: 25px auto;
+}
+
+/* Integración del carrusel con el fondo */
+.inicio-nodo .seccion-proyectos {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  text-align: center;
+}
+.inicio-nodo .seccion-proyectos #carouselNodo {
+  max-width: 700px;
+  width: 100%;
+  margin: 25px auto;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+.inicio-nodo .seccion-proyectos #carouselNodo .carousel-inner {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+.inicio-nodo .seccion-proyectos #carouselNodo .carousel-item img {
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  mask-image: radial-gradient(ellipse at center, black 55%, transparent 100%);
+}
+
+/* Fondo con destellos de luz para el inicio */
+.inicio-nodo {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  background: radial-gradient(circle at 15% 10%, rgba(80, 160, 255, 0.18), transparent 28%), radial-gradient(circle at 85% 20%, rgba(55, 125, 255, 0.12), transparent 30%), radial-gradient(circle at 50% 75%, rgba(80, 160, 255, 0.1), transparent 22%);
+}
+
+.inicio-nodo::before,
+.inicio-nodo::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(60px);
+  z-index: 0;
+}
+
+.inicio-nodo::before {
+  width: 280px;
+  height: 280px;
+  top: 80px;
+  left: -60px;
+  background: rgba(80, 160, 255, 0.18);
+}
+
+.inicio-nodo::after {
+  width: 320px;
+  height: 320px;
+  right: -80px;
+  top: 420px;
+  background: rgba(55, 125, 255, 0.12);
+}
+
+/* Para que el contenido quede por encima de las luces */
+.inicio-nodo > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Iluminación suave detrás del carrusel */
+.inicio-nodo .seccion-proyectos {
+  position: relative;
+  isolation: isolate;
+}
+.inicio-nodo .seccion-proyectos::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 10% 40%, rgba(0, 170, 255, 0.22), transparent 35%), radial-gradient(ellipse at 90% 70%, rgba(55, 125, 255, 0.25), transparent 35%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Carrusel de Proyectos integrado con el fondo */
+.proyectos-carrusel {
+  position: relative;
+  text-align: center;
+  isolation: isolate;
+}
+.proyectos-carrusel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 15% 40%, rgba(0, 170, 255, 0.18), transparent 35%), radial-gradient(ellipse at 85% 65%, rgba(55, 125, 255, 0.18), transparent 35%);
+  filter: blur(55px);
+  pointer-events: none;
+  z-index: -1;
+}
+.proyectos-carrusel #carouselNodo {
+  max-width: 700px;
+  width: 100%;
+  margin: 25px auto;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+.proyectos-carrusel #carouselNodo .carousel-inner {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+.proyectos-carrusel #carouselNodo .carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  -webkit-mask-image: radial-gradient(ellipse at center, black 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse at center, black 58%, transparent 100%);
+}
+
+/* Fondo animado de NODO */
+body {
+  isolation: isolate;
+}
+body::before {
+  content: "";
+  position: fixed;
+  top: 15%;
+  left: 5%;
+  width: 450px;
+  height: 450px;
+  background-image: url("../images/simbolo-nodo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.22;
+  mix-blend-mode: screen;
+  pointer-events: none;
+  z-index: -1;
+  animation: flotarNodo 45s ease-in-out infinite;
+}
+
+@keyframes flotarNodo {
+  0%, 100% {
+    transform: translate(0, 0) rotate(-10deg);
+  }
+  50% {
+    transform: translate(40vw, 20vh) rotate(15deg);
+  }
+}
+/* Adaptación a celulares */
+@media (max-width: 768px) {
+  body::before {
+    width: 220px;
+    height: 220px;
+    opacity: 0.1;
+  }
+}
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
+/* Tamaño general de los carruseles */
+#carouselNodo {
+  max-width: 700px;
+  width: 100%;
+  margin: 25px auto;
+}
+#carouselNodo .carousel-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
 /*# sourceMappingURL=style.css.map */

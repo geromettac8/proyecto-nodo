@@ -1,0 +1,54 @@
+/* Fondo animado de NODO */
+
+body {
+    isolation: isolate;
+
+    &::before {
+        content: "";
+        position: fixed;
+        top: 15%;
+        left: 5%;
+        width: 450px;
+        height: 450px;
+
+        background-image: url("../images/simbolo-nodo.png");
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        opacity: 0.22;
+        mix-blend-mode: screen;
+        pointer-events: none;
+        z-index: -1;
+
+        animation: flotarNodo 45s ease-in-out infinite;
+    }
+}
+
+@keyframes flotarNodo {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-10deg);
+    }
+
+    50% {
+        transform: translate(40vw, 20vh) rotate(15deg);
+    }
+}
+
+/* Adaptación a celulares */
+
+@media (max-width: 768px) {
+    body::before {
+        width: 220px;
+        height: 220px;
+        opacity: 0.10;
+    }
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+    body::before {
+        animation: none;
+    }
+}
