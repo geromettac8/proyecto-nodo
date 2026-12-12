@@ -36,12 +36,13 @@ figure {
             0 0 15px rgba(56, 189, 248, 0.12);
         transition: transform $duracion-transicion ease,
             box-shadow $duracion-transicion ease,
-            background-color $duracion-transicion ease;
+            background-color $duracion-transicion ease,
+            border-color $duracion-transicion ease;
 
         &:first-child {
             grid-area: interaccion;
         }
-
+›
         &:last-child {
             grid-area: ventas;
         }
@@ -49,7 +50,9 @@ figure {
         &:hover {
             background-color: $color-card-hover;
             @include elevar(5px);
-            box-shadow: $sombra-hover;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3),
+                0 0 25px rgba(56, 189, 248, 0.4);
+            border-color: $color-acento;
         }
     }
 
