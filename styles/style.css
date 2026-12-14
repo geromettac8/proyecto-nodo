@@ -481,7 +481,7 @@ body::before {
   left: 5%;
   width: 450px;
   height: 450px;
-  background-image: url("../images/simbolo-nodo.png");
+  background-image: url("../assets/images/simbolo-nodo.png");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;

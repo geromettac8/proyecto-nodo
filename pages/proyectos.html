@@ -5,7 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Proyectos de Marketing Digital | NODO Estudio Digital</title>
-<meta name="description" content="Explorá los proyectos y estrategias de marketing digital de NODO, incluyendo campañas publicitarias de interacción y ventas en Meta Ads.">
+  <meta name="description"
+    content="Explorá los proyectos y estrategias de marketing digital de NODO, incluyendo campañas publicitarias de interacción y ventas en Meta Ads.">
+  <meta name="keywords"
+    content="proyectos de marketing digital, portfolio NODO, campañas publicitarias, creatividad digital, estrategias de comunicación, proyectos Meta Ads">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
   <!-- Bootstrap CSS -->
@@ -52,10 +55,10 @@
       <h1 class="titulo-principal">Proyectos de marketing digital</h1>
 
       <p class="texto-general">
-    Conocé los proyectos y estrategias de publicidad digital
-    desarrollados por NODO Estudio Digital, enfocados en
-    generar interacción y potenciar las ventas.
-</p>
+        Conocé los proyectos y estrategias de publicidad digital
+        desarrollados por NODO Estudio Digital, enfocados en
+        generar interacción y potenciar las ventas.
+      </p>
     </section>
 
     <section class="seccion-proyectos proyectos-carrusel">
@@ -88,13 +91,8 @@
       </p>
       <!-- Carousel de Bootstrap -->
 
-      <div id="carouselNodo" class="carousel slide"
-    data-bs-ride="carousel"
-    data-bs-interval="5000"
-    data-bs-pause="hover"
-    aria-label="Galería de proyectos"
-    aria-roledescription="carrusel"
-    role="region">
+      <div id="carouselNodo" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000"
+        data-bs-pause="hover" aria-label="Galería de proyectos" aria-roledescription="carrusel" role="region">
 
         <div class="carousel-indicators">
           <button type="button" data-bs-target="#carouselNodo" data-bs-slide-to="0" class="active" aria-current="true"
@@ -107,39 +105,41 @@
 
           <div class="carousel-item active">
             <a href="servicios.html">
-              <img src="../images/campana-interaccion.png" class="d-block w-100" alt="Conocé nuestras campañas de interacción en Meta Ads">
+              <img src="../assets/images/campana-interaccion.png" class="d-block w-100"
+                alt="Conocé nuestras campañas de interacción en Meta Ads">
             </a>
           </div>
 
 
           <div class="carousel-item">
             <a href="servicios.html">
-              <img src="../images/campana-ventas.png" class="d-block w-100" alt="Conocé nuestras campañas publicitarias orientadas a ventas">
+              <img src="../assets/images/campana-ventas.png" class="d-block w-100"
+                alt="Conocé nuestras campañas publicitarias orientadas a ventas">
             </a>
           </div>
 
 
           <div class="carousel-item">
             <a href="nosotros.html">
-              <img src="../images/estrategia-digital.png" class="d-block w-100" alt="Conocé la estrategia de marketing digital de NODO">
+              <img src="../assets/images/estrategia-digital.png" class="d-block w-100"
+                alt="Conocé la estrategia de marketing digital de NODO">
             </a>
           </div>
-
-
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselNodo" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Anterior</span>
-          </button>
-
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselNodo" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Siguiente</span>
-          </button>
         </div>
-        <button type="button" id="pausarCarrusel"
-    class="btn btn-outline-light d-block mx-auto mt-3">
-    ⏸ Pausar carrusel
-</button>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselNodo" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselNodo" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+      <button type="button" id="pausarCarrusel" class="btn btn-outline-light d-block mx-auto mt-3">
+        ⏸ Pausar carrusel
+      </button>
     </section>
 
   </main>
@@ -151,26 +151,26 @@
 
   <!-- Bootstrap JavaScript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>
+  <script>
     const carrusel = bootstrap.Carousel.getOrCreateInstance(
-        document.getElementById('carouselNodo')
+      document.getElementById('carouselNodo')
     );
 
     const botonPausa = document.getElementById('pausarCarrusel');
     let pausado = false;
 
     botonPausa.addEventListener('click', function () {
-        if (pausado) {
-            carrusel.cycle();
-            botonPausa.textContent = '⏸ Pausar carrusel';
-        } else {
-            carrusel.pause();
-            botonPausa.textContent = '▶ Reanudar carrusel';
-        }
+      if (pausado) {
+        carrusel.cycle();
+        botonPausa.textContent = '⏸ Pausar carrusel';
+      } else {
+        carrusel.pause();
+        botonPausa.textContent = '▶ Reanudar carrusel';
+      }
 
-        pausado = !pausado;
+      pausado = !pausado;
     });
-</script>
+  </script>
 </body>
 
 </html>

@@ -1,0 +1,13 @@
+/* Tamaño general de los carruseles */
+
+#carouselNodo {
+    max-width: 700px;
+    width: 100%;
+    margin: 25px auto;
+
+    .carousel-item img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
